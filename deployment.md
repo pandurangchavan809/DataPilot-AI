@@ -69,6 +69,7 @@ The browser calls the Render backend **directly**, so two settings must point at
 
 3. **Environment variables** (Environment tab → Add). Copy the values from your local `.env`:
 
+
    | Key | Value | Why |
    |---|---|---|
    | `PYTHON_VERSION` | `3.11.9` | Same Python the project is tested on |
